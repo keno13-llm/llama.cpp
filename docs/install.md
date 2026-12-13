@@ -76,3 +76,13 @@ nix-env --file '<nixpkgs>' --install --attr llama-cpp
 For non-flake enabled installs.
 
 This expression is automatically updated within the [nixpkgs repo](https://github.com/NixOS/nixpkgs/blob/nixos-24.05/pkgs/by-name/ll/llama-cpp/package.nix#L164).
+
+## Check that the CLI is available
+
+Once installed, you can verify that the `llama-cli` binary is available on your `PATH`:
+
+```sh
+llama-cli --version
+```
+
+If the command runs and prints a version string, the CLI can be resolved on your `PATH` and is ready to use. If the shell reports that the command is not found, the installation may not have completed or the binary's directory may not be on your `PATH` yet.
