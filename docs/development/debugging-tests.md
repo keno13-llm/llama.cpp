@@ -67,6 +67,8 @@ The output of this command will give you the command & arguments needed to run G
 ctest -R "test-tokenizer" -V -N
 ```
 
+Note that `-R` matches test names as a regex, not the whole name: an unanchored selector such as `test-tokenizer` can match several tests (e.g. `test-tokenizer-0-llama-spm`, `test-tokenizer-0-falcon`, ...), while an anchored selector like `^test-tokenizer-0-llama-spm$` matches that exact test name.
+
 This may return output similar to below (focusing on key lines to pay attention to):
 
 ```bash
